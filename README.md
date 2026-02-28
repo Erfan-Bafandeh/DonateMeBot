@@ -1,2 +1,5 @@
 # DonateMeBot
-A bot developed with balepy lib for get donations from bale users.
+With The Donate ME Bot You Can get Donates.
+<!-- 
+## How To Run?
+```bash -->
